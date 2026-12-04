@@ -9,7 +9,7 @@ draft: true
 
 ## כותרת משנה
 
-טקסט עם **הדגשה**, *נטוי* ו[קישור](https://talmarketing.co.il).
+טקסט עם **הדגשה**, *נטוי* ו[קישור](https://www.talmarketing.co.il).
 
 - נקודה ברשימה
 - עוד נקודה
