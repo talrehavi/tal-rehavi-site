@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://talmarketing.co.il/sitemap.xml
+Sitemap: https://www.talmarketing.co.il/sitemap.xml
