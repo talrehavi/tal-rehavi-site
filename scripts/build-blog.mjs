@@ -113,7 +113,7 @@ const head = ({ title, description, url, type = 'website', image }) => `<!doctyp
 <link rel="alternate" type="application/rss+xml" title="בלוג Tal Marketing" href="/blog/rss.xml">
 </head>
 <body>
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TJGLXBP7" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBZPWV9L" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip-link" href="#main">דילוג לתוכן הראשי</a>
 <header class="b-header">
 <div class="b-bar">
