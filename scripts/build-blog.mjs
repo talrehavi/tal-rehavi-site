@@ -109,6 +109,7 @@ const head = ({ title, description, url, type = 'website', image }) => `<!doctyp
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&amp;family=Heebo:wght@300;500;600&amp;family=Jost:wght@300&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/blog.css">
+<script src="/consent.js"></script>
 <script src="/analytics.js"></script>
 <link rel="alternate" type="application/rss+xml" title="בלוג Tal Marketing" href="/blog/rss.xml">
 </head>
@@ -143,7 +144,7 @@ const foot = `<section class="b-contact" aria-labelledby="b-contact-h">
 <footer class="b-footer">
 <div class="b-bar">
 <span><span dir="ltr">Tal Marketing</span> · טל רחבי · שיווק דיגיטלי, קריאייטיב ו-AI</span>
-<span class="b-foot-links"><a href="/blog">בלוג</a><a href="/accessibility">הצהרת נגישות</a></span>
+<span class="b-foot-links"><a href="/blog">בלוג</a><a href="/accessibility">הצהרת נגישות</a><a href="/privacy">מדיניות פרטיות</a><a href="/privacy#cookies" data-consent-settings>הגדרות עוגיות</a></span>
 </div>
 </footer>
 </body>
@@ -224,7 +225,7 @@ ${posts.length ? `<div class="b-grid">${posts.map(card).join('\n')}</div>` : '<p
 ` + foot;
 writeFileSync(join(OUT, 'index.html'), index);
 
-const urls = ['', '/blog', ...posts.map((p) => `/blog/${p.slug}`), '/accessibility'];
+const urls = ['', '/blog', ...posts.map((p) => `/blog/${p.slug}`), '/accessibility', '/privacy'];
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
