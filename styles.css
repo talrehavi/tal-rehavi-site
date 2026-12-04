@@ -174,3 +174,28 @@ html.no-motion{scroll-behavior:auto}
 #top .heroout>div:first-child>p{font-size:18px !important;line-height:1.6 !important}
 #top .btn-solid,#top .btn-line{padding:14px 24px !important;font-size:17px !important}
 }
+
+/* Lead form (contact section) */
+.lead-form{width:100%;max-width:760px;margin-top:10px;text-align:right;background:rgba(249,247,243,.06);border:1px solid rgba(249,247,243,.16);border-radius:28px;padding:30px;box-sizing:border-box;font-family:'Assistant',sans-serif}
+.lf-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.lf-wide{grid-column:1 / -1}
+.lf-field{display:flex;flex-direction:column;gap:6px}
+.lf-field label{font-size:16px;font-weight:600;color:#F9F7F3}
+.lf-field label span{color:#96AC9E}
+.lf-field input,.lf-field select,.lf-field textarea{width:100%;box-sizing:border-box;min-height:50px;padding:12px 16px;border-radius:14px;border:1px solid rgba(249,247,243,.3);background:#F9F7F3;color:#282C2D;font:400 17px/1.5 'Assistant',sans-serif}
+.lf-field textarea{resize:vertical;min-height:110px}
+.lf-field input[dir="ltr"]{text-align:right}
+.lf-field input:focus-visible,.lf-field select:focus-visible,.lf-field textarea:focus-visible{outline:2px solid #96AC9E;outline-offset:2px}
+.lf-field [aria-invalid="true"]{border:2px solid #E8A39A}
+.lf-err{min-height:0;font-size:15px;color:#F2B8B0}
+.lf-err:empty{display:none}
+.lf-hp{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.lf-note{margin:18px 0 0;font-size:15px;color:#BDB8AF}
+.lf-note a{color:#F9F7F3}
+.lf-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:18px}
+.lf-submit{border:0;cursor:pointer;background:#F9F7F3;color:#282C2D;padding:17px 34px;border-radius:999px;font:600 18px 'Assistant',sans-serif;min-height:54px}
+.lf-submit[disabled]{opacity:.6;cursor:wait;transform:none !important}
+.lf-status{font-size:16px;color:#D8D4CC}
+.lf-status.is-error{color:#F2B8B0}
+.lf-status a{color:#F9F7F3}
+@media (max-width:640px){.lead-form{padding:22px 18px;border-radius:22px}.lf-grid{grid-template-columns:1fr}.lf-submit{width:100%}}
