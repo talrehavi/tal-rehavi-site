@@ -1,4 +1,4 @@
-/* Google Tag Manager container GTM-TJGLXBP7 (official loader).
+/* Google Tag Manager container GTM-WBZPWV9L (Tal Marketing account, official loader).
    Kept in a self-hosted file so the site's Content-Security-Policy can stay
    free of 'unsafe-inline'. GA4 (G-4KS2PZN6KS) is connected as a Google tag
    inside GTM, not here, so page views are counted once. */
@@ -9,4 +9,4 @@
   j.async = true;
   j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
   f.parentNode.insertBefore(j, f);
-})(window, document, 'script', 'dataLayer', 'GTM-TJGLXBP7');
+})(window, document, 'script', 'dataLayer', 'GTM-WBZPWV9L');
