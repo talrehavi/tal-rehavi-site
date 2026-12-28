@@ -5,10 +5,10 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const brow=(u,img,alt,t)=>`<div class="brow"><div class="bar"><b></b><b></b><b></b><span>${u}</span></div><div class="win ${t?'pan':''}"><img src="img/${img}.jpg" alt="${alt}" loading="lazy"></div></div>`;
 const card=(href,inner,name,what)=>`<a href="https://${href}">${inner}<p>${name}<small>${what}</small></p></a>`;
-const ph=(img,alt)=>`<div class="phone"><div class="win pan" style="--t:20s"><img src="img/${img}.jpg" alt="${alt}" loading="lazy"></div></div>`;
+const ph=(u,img,alt)=>`<div class="phone"><div class="bar"><span>${u}</span></div><div class="win pan"><img src="img/${img}.jpg" alt="${alt}" loading="lazy"></div></div>`;
 $('#more').innerHTML=`<div class="col">${card('olielgroup.co.il',brow('olielgroup.co.il','oliel-d','אתר Oliel Group',1),'Oliel Group','נדל״ן בקפריסין')}${card('mash4u.co.il/etai-nisimi',brow('mash4u.co.il','mash4u','דף הנחיתה של איתי ניסימי'),'איתי ניסימי','ייעוץ משכנתאות')}</div>
 <div class="col tall">${card('hummuscm.com',brow('hummuscm.com','hummus-d','אתר Hummus Garden',1),'Hummus Garden','מסעדה בצ׳יאנג מאי')}</div>
-<div class="col">${card('buyandgo.co.il',ph('buyandgo-m','אתר Buy&Go'),'Buy&amp;Go','מכירת רכבים')}</div><div class="col">${card('roeychapell.com',ph('roey-m','אתר עמותת רועי צ׳אפל'),'רועי צ׳אפל','עמותה')}</div>`;
+<div class="col">${card('buyandgo.co.il',ph('buyandgo.co.il','buyandgo-m','אתר Buy&Go'),'Buy&amp;Go','מכירת רכבים')}</div><div class="col">${card('roeychapell.com',ph('roeychapell.com','roey-m','אתר עמותת רועי צ׳אפל'),'רועי צ׳אפל','עמותה')}</div>`;
 
 const AI=[['cam2','היא לוחצת על הכפתור העליון, הפלאש יורה הבזק לבן אחד, ואז היא מורידה את המצלמה לגובה הסנטר ופורצת בצחוק אמיתי.','מצלמה'],
 ['engrave','חוד היהלום חורט לאט קו מעוקל וחלק במשטח הכסף. סלסולים זעירים ומבריקים של כסף מתרוממים ונושרים.','חריטה על כסף'],
@@ -58,9 +58,12 @@ const size=()=>$$('.pan').forEach(p=>p.style.setProperty('--h',p.clientHeight+'p
 const set=i=>{if(i==now)return;now=i;mute();
  S.forEach((s,j)=>{s.classList.toggle('on',j==i);s.querySelectorAll('video').forEach(v=>j==i&&!calm?v.play().catch(()=>{}):v.pause())});
  $$('#dots button').forEach((b,j)=>b.setAttribute('aria-current',j==i));
- $('#prev').disabled=i==0;$('#next').disabled=i==N-1;if(S[i].id=='ai')pick(cur);$('#cta').hidden=i==N-1;if(S[i].id=='auto')demo()};
+ $('#prev').disabled=i==0;$('#next').classList.toggle('hint',i==0);$('#next').disabled=i==N-1;if(S[i].id=='ai')pick(cur);$('#cta').hidden=i==N-1;if(S[i].id=='auto')demo()};
 const read=()=>set(Math.round(Math.abs(rail.scrollLeft)/rail.clientWidth));
 rail.addEventListener('scroll',read,{passive:true});
+// a screen only scrolls down; undo any sideways offset a browser leaves on it
+const level=()=>S.forEach(s=>{if(s.scrollLeft)s.scrollLeft=0});
+S.forEach(s=>s.addEventListener('scroll',level,{passive:true}));addEventListener('pageshow',level);setTimeout(level,1300);
 addEventListener('resize',()=>{size();rail.scrollTo({left:-now*rail.clientWidth,behavior:'auto'})});
 addEventListener('keydown',e=>{if(big.open)return;const k={ArrowLeft:1,PageDown:1,ArrowRight:-1,PageUp:-1}[e.key];if(k){e.preventDefault();go(now+k)}});
 let lock=0;
