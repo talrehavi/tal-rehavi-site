@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- Relative paths below resolve here, because the page is served at /portfolio without a trailing slash -->
+<base href="/portfolio/">
+<!-- Google Tag Manager -->
+<script src="/consent.js"></script>
+<script src="/analytics.js"></script>
+<title>תיק עבודות | Tal Marketing – טל רחבי</title>
+<meta name="description" content="תיק העבודות של טל רחבי: אתרים, סרטונים שנוצרו עם AI, אוטומציות, באנרים ותוצאות מקמפיינים.">
+<link rel="canonical" href="https://www.talmarketing.co.il/portfolio">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="תיק עבודות – טל רחבי">
+<meta property="og:description" content="תיק העבודות של טל רחבי: אתרים, סרטונים שנוצרו עם AI, אוטומציות, באנרים ותוצאות מקמפיינים.">
+<meta property="og:url" content="https://www.talmarketing.co.il/portfolio">
+<meta property="og:image" content="https://www.talmarketing.co.il/assets/og-image.png">
+<meta name="theme-color" content="#F9F7F3">
+<link rel="icon" type="image/png" href="/assets/logo.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Jost:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;--ink:#282C2D;--soft:#4A4E4F;--cream:#F9F7F3;--sage:#96AC9E;--deep:#4F6255;--mist:#C7D4CB;--ease:cubic-bezier(.2,.75,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}body{height:100dvh}
+body{background:var(--cream);color:var(--ink);font:17px/1.55 Heebo,Arial,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+h1,h2,p,ul,figure{margin:0;padding:0}
+h1{font-weight:800;font-size:clamp(46px,7.2vw,104px);line-height:.98;letter-spacing:-.03em}
+h2{font-weight:800;font-size:clamp(34px,4.4vw,62px);line-height:1.04;letter-spacing:-.025em}
+img,video{display:block;max-width:100%}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;padding:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.lat{font-family:Jost,Heebo,sans-serif;direction:ltr;unicode-bidi:isolate}
+
+#rail{height:100%;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+#rail::-webkit-scrollbar{display:none}
+#track{position:relative;display:flex;height:100%;width:calc(var(--n)*100%)}
+#rib{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+#rib path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+#track section{position:relative;flex:0 0 calc(100%/var(--n));height:100%;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden auto;scrollbar-width:none;background:var(--bg)}
+#track section::-webkit-scrollbar{display:none}
+.in{position:relative;z-index:2;min-height:100%;max-width:1360px;margin:auto;padding:84px clamp(18px,5vw,72px) 104px;display:grid;align-items:center;gap:clamp(24px,4vw,64px)}
+.lead{font-size:clamp(17px,1.5vw,21px);color:var(--soft);max-width:34em;margin-top:16px}
+.two{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--ink);color:#fff;font-weight:500;text-decoration:none;margin-top:26px;transition:transform .3s var(--ease),background .3s}
+.btn:hover{transform:translateY(-3px);background:var(--deep)}
+.btn.l{background:#fff;color:var(--ink)}
+
+/* entrance: panels are readable without it, motion only shifts */
+.mv{transition:transform .9s var(--ease);transform:translateX(-70px)}
+.mv.b{transform:translateX(-150px);transition-duration:1.15s}
+.on .mv{transform:none}
+
+/* cover */
+#s0 .in{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}
+.stage{position:relative;height:min(74vh,680px);perspective:1200px}
+.stage .disc{position:absolute;inset:6% 8%;margin:auto;aspect-ratio:1;max-height:88%;border-radius:50%;background:radial-gradient(circle at 36% 28%,#DDE6DF,#A9BCB0)}
+.fl{position:absolute;transform:translate3d(calc(var(--px,0)*var(--d)*1px),calc(var(--py,0)*var(--d)*1px),0) rotate(var(--r));transition:transform .5s ease-out}
+.fl>*{width:100%;border-radius:18px;box-shadow:0 26px 50px -22px rgba(40,44,45,.55);animation:bob 7s ease-in-out infinite;animation-delay:var(--w);background:#fff}
+.fl .c{overflow:hidden;aspect-ratio:9/16}.fl .c>*{width:100%;height:100%;object-fit:cover;object-position:top}
+@keyframes bob{50%{transform:translateY(-14px)}}
+.go{display:inline-flex;align-items:center;gap:12px;margin-top:34px;font-weight:500;min-height:48px}
+.go i{display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:var(--ink);color:#fff;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateX(-10px)}}
+
+/* sites */
+.dev{position:relative;padding:0 0 26px 9%}
+.brow{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(40,44,45,.6)}
+.bar{display:flex;align-items:center;gap:6px;height:34px;padding:0 14px;background:#fff;direction:ltr}
+.bar b{width:9px;height:9px;border-radius:50%;background:#DAD6CE}
+.bar span{margin-inline-start:10px;font:500 13px Jost,sans-serif;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win{overflow:hidden;position:relative}
+.win img{width:100%}
+.dev .win{aspect-ratio:16/10}
+.phone{border:7px solid #fff;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 34px 60px -26px rgba(40,44,45,.65)}
+.phone .win{border-radius:23px;aspect-ratio:9/18.5}
+.dev .phone{position:absolute;left:0;bottom:0;width:23%}
+.on .pan img{animation:pan var(--t,16s) ease-in-out 1s infinite alternate}
+@keyframes pan{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(calc(-100% + var(--h,300px)))}}
+.pan:hover img{animation-play-state:paused}
+.more{display:grid;grid-template-columns:1.3fr 1.3fr .74fr .74fr;gap:22px;align-items:center}
+.more a{text-decoration:none;display:block;transition:transform .5s var(--ease)}
+.more a:hover{transform:translateY(-8px)}
+.more .brow .win{aspect-ratio:16/8}.more .tall .win{aspect-ratio:16/18}
+.more p{display:flex;flex-wrap:wrap;gap:0 10px;margin-top:10px;font-weight:500}.more small{font-size:14px;color:var(--soft);font-weight:400}
+.col{display:grid;gap:18px}
+
+/* ai */
+.lab{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center}
+.ask{background:#fff;border-radius:26px;padding:26px 28px;box-shadow:0 30px 60px -40px rgba(40,44,45,.6)}
+.ask h3{margin:0 0 8px;font-size:17px}
+#prompt{font:500 clamp(19px,1.75vw,25px)/1.45 Heebo,sans-serif;min-height:6.2em;margin:0}
+#prompt.t::after{content:"";display:inline-block;width:3px;height:1em;margin-right:3px;background:var(--deep);vertical-align:-.12em;animation:bl .8s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.pick{display:flex;gap:12px;margin-top:18px}
+.pick button{flex:1;max-width:92px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;opacity:.62;transition:.35s var(--ease)}
+.pick img{width:100%;height:100%;object-fit:cover}
+.pick [aria-pressed=true]{opacity:1;box-shadow:0 0 0 3px #fff,0 0 0 6px var(--deep);transform:translateY(-5px)}
+.show{height:min(70vh,640px);aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#E9E4DA;box-shadow:0 40px 80px -36px rgba(40,44,45,.65)}
+.show video{width:100%;height:100%;object-fit:cover}
+.show.new video{animation:wipe 1.5s var(--ease)}
+@keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+
+/* reels */
+.reels{display:flex;justify-content:center;gap:clamp(12px,2vw,28px)}
+.reel{position:relative;flex:0 1 auto;height:min(62vh,580px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;box-shadow:0 34px 70px -34px rgba(40,44,45,.65);transition:transform .6s var(--ease)}
+.reel:nth-child(1){transform:rotate(3deg) translateY(14px)}.reel:nth-child(3){transform:rotate(-3deg) translateY(14px)}
+.reel:hover{transform:translateY(-8px)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel span{position:absolute;inset:auto 12px 12px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.93);border-radius:99px;padding:8px 16px;font-size:14px;font-weight:500}
+
+/* banners */
+#banners .in{grid-template-rows:auto 1fr;padding-inline:0;max-width:none;gap:20px}
+#banners header{padding-inline:clamp(18px,5vw,72px);max-width:1360px;width:100%;margin:auto}
+.wall{display:grid;gap:22px;margin-top:30px;transform:rotate(-3deg);direction:ltr}
+.row{display:flex;gap:22px;width:max-content;animation:slide 60s linear infinite}
+.row.r{animation-direction:reverse;animation-duration:70s}
+.wall:hover .row,.wall:focus-within .row{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.row button{height:min(29vh,280px);border-radius:16px;overflow:hidden;box-shadow:0 18px 34px -20px rgba(40,44,45,.6);transition:transform .4s var(--ease)}
+.row button:hover{transform:scale(1.06) rotate(2deg)}
+.row img{height:100%;width:auto;max-width:none}
+
+/* results */
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(0,1.15fr);gap:20px;align-items:stretch}
+.res>div{border-radius:28px;padding:28px;background:#fff;display:flex;flex-direction:column}
+.res strong{font-weight:800;font-size:clamp(58px,7.4vw,108px);line-height:.95;letter-spacing:-.04em}
+.res em{font-style:normal;font-weight:700;font-size:22px;margin-top:10px}
+.res p{color:var(--soft);margin-top:auto;padding-top:20px}
+.res .roi{background:var(--deep);color:#fff}.res .roi p{color:#E6ECE8}
+.bars{display:flex;align-items:flex-end;gap:16px;height:210px;margin-top:14px}
+.bars i{flex:1;font-style:normal;font-weight:800;font-size:44px;line-height:1;display:grid;place-items:start center;padding-top:14px;border-radius:16px;background:var(--sage);color:var(--ink);height:var(--v);transform-origin:bottom;transition:transform 1.2s var(--ease) .3s;transform:scaleY(.35)}
+.bars i+i{background:#fff}.on .bars i{transform:none}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.words p{grid-column:span 2;background:#fff;border-radius:26px 26px 6px 26px;padding:24px 26px;font-size:19px;font-weight:500;line-height:1.45;box-shadow:0 24px 50px -38px rgba(40,44,45,.6)}
+.words p:nth-child(1){grid-column:span 4;font-size:clamp(26px,3vw,42px);font-weight:700;line-height:1.2;background:var(--deep);color:#fff}
+.words p:nth-child(5){grid-column:span 2}
+#talk .in{grid-template-columns:1fr;text-align:center;justify-items:center;align-content:center}
+#talk img{width:120px}#talk .lead{margin-inline:auto}
+.ways{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px}
+
+.lead,h2{text-wrap:balance}
+/* illustrated film */
+.film{display:flex;justify-content:center;align-items:center;gap:clamp(14px,2.4vw,34px)}
+.reel.solo,.reel.solo:hover{transform:none;height:min(72vh,660px);flex:none}
+.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;width:min(24vw,310px)}
+.frames img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;box-shadow:0 20px 40px -26px rgba(40,44,45,.6)}
+.frames img:nth-child(even){transform:translateY(22px)}
+
+/* automation */
+.flow{display:grid;grid-template-columns:minmax(0,1fr) 92px minmax(0,1.1fr);align-items:center;gap:14px 26px}
+.flow h3{margin:0 0 12px;font-size:19px}
+.form{background:#fff;border-radius:26px;padding:26px;box-shadow:0 34px 70px -40px rgba(40,44,45,.6)}
+.form p{border-bottom:2px solid #E4DFD5;padding:8px 0;margin-bottom:12px}
+.form b{display:block;min-height:1.55em;font-weight:500}
+.flow small{display:block;font-size:14px;color:var(--soft)}
+.form i{display:grid;place-items:center;font-style:normal;font-weight:700;min-height:48px;border-radius:99px;background:var(--ink);color:#fff;transition:.3s var(--ease)}
+.s1 .form i{background:var(--deep);transform:scale(.95)}
+.hub{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:#fff;font-weight:500;font-size:19px;transition:.4s var(--ease)}
+.hub::before{content:"";position:absolute;inset:-9px;border-radius:50%;border:3px dashed var(--deep);opacity:.45}
+.s2 .hub{background:var(--deep);color:#fff}.s2 .hub::before{animation:spin 5s linear infinite;opacity:1}
+@keyframes spin{to{transform:rotate(1turn)}}
+.flow ul{list-style:none;display:grid;gap:14px}
+.flow li{position:relative;background:#fff;border-radius:20px;padding:16px 20px 16px 58px;transition:transform .5s var(--ease),box-shadow .5s}
+.flow li::after{content:"✓";position:absolute;left:16px;top:50%;width:30px;height:30px;margin-top:-15px;display:grid;place-items:center;border-radius:50%;background:var(--deep);color:#fff;font-weight:700;transform:scale(0);transition:transform .4s var(--ease)}
+.s3 li:nth-child(1),.s4 li:nth-child(2),.s5 li:nth-child(3){transform:translateX(-10px);box-shadow:0 24px 44px -28px rgba(40,44,45,.7)}
+.s3 li:nth-child(1)::after,.s4 li:nth-child(2)::after,.s5 li:nth-child(3)::after{transform:none}
+.note{grid-column:1/-1;font-size:14px;color:var(--soft)}
+
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.jump button{min-height:44px;padding:0 18px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px #DCD6CA;font-weight:500;font-size:16px;transition:.3s}
+.jump button:hover{background:var(--ink);color:#fff}
+.cta{position:fixed;z-index:5;top:16px;left:clamp(18px,5vw,72px);display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--deep);color:#fff;font-size:15px;font-weight:500;text-decoration:none}
+.cta:hover{background:var(--ink)}.cta[hidden]{display:none}
+.legal{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-top:18px;font-size:14px;color:var(--soft)}.legal a{padding:6px 0}
+
+nav{position:fixed;z-index:5;inset:auto 0 18px;display:flex;justify-content:center;align-items:center;gap:8px;pointer-events:none}
+nav>*{pointer-events:auto}
+.dots{display:flex;background:rgba(255,255,255,.94);border-radius:99px;padding:0 8px;box-shadow:0 10px 30px -14px rgba(40,44,45,.5)}
+.dots button{padding:0 13px;min-height:46px;font-size:14px;color:var(--soft);border-radius:99px}
+.dots [aria-current=true]{color:var(--ink);font-weight:700;box-shadow:inset 0 -3px var(--deep);border-radius:0}
+.ar{width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:0 10px 30px -14px rgba(40,44,45,.5);font-size:20px}
+.ar:disabled{opacity:.35}
+.brand img{width:100%}.brand{position:fixed;z-index:5;top:16px;right:clamp(18px,5vw,72px);width:46px}
+dialog{border:0;padding:0;background:none;max-width:min(92vw,720px);max-height:88vh}
+dialog img{border-radius:20px;max-height:84vh;margin:auto}
+dialog::backdrop{background:rgba(238,234,226,.94)}
+
+@media(max-width:1180px){
+ .dots button{font-size:0;padding:0;width:min(26px,calc((100vw - 144px)/11));min-height:44px;display:grid;place-items:center}
+ .dots button{position:relative}.dots button::before{content:"";position:absolute;inset:0;margin:auto;width:8px;height:8px;border-radius:9px;background:#B9BDB6;transition:.3s}
+ .dots [aria-current=true]{box-shadow:none}.dots [aria-current=true]::before{width:22px;background:var(--deep)}
+}
+@media(max-width:860px){
+ .in{padding:76px 18px 92px;gap:22px;align-content:center}
+ .two,#s0 .in{grid-template-columns:minmax(0,1fr)}
+ .stage{height:46vh;width:100%;max-width:520px;margin-inline:auto}.go{margin-top:14px}
+ .btn{margin-top:16px}.lead{margin-top:10px}
+ .dev .phone{width:27%}
+ .more{grid-template-columns:repeat(6,minmax(0,1fr));align-items:start;gap:14px 10px}.col{display:contents}
+ .more a{grid-column:span 2}.col:first-child a{grid-column:span 3}
+ .more .brow .win{aspect-ratio:4/3;max-height:21vh;width:100%}.more .tall .win,.more .phone .win{aspect-ratio:9/16;max-height:25vh;width:100%}
+ .more .bar{height:24px;padding:0 9px;gap:4px}.more .bar b{width:6px;height:6px}.more .bar span{font-size:11px;margin-inline-start:4px}
+ .more .phone{border-width:4px;border-radius:18px}.more .phone .win{border-radius:14px}
+ .more p{font-size:15px;line-height:1.3;margin-top:7px}.more small{font-size:13px;flex-basis:100%}
+ .jump{margin-top:14px;gap:6px}.jump button{padding:0 14px;font-size:15px}
+ .cta{top:14px;font-size:14px;padding:0 16px}
+ .reel.solo{height:min(50vh,460px);flex:none}.frames{width:min(30vw,190px);grid-template-columns:1fr;gap:8px}.frames img{aspect-ratio:1;border-radius:12px}.frames img:nth-child(even){transform:none}.frames img:nth-child(4){display:none}
+ .flow{grid-template-columns:minmax(0,1fr);gap:18px}.hub{width:66px;margin:auto;font-size:15px}.hub::before{inset:-6px}
+ .form{padding:14px 18px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.form h3{grid-column:1/-1;margin:0;font-size:16px}.form p{margin-bottom:10px;padding:5px 0}.form b{font-size:15px}.form i{grid-column:1/-1;min-height:40px}
+ .flow ul{gap:8px}.flow li{padding:9px 16px 9px 54px;border-radius:16px}.note{text-align:center;margin-top:-8px}
+ .words p:nth-child(3){display:none}.legal{margin-top:10px}
+ h1 br{display:none}.jump+.go{margin-top:12px}#s0 .in{gap:10px}#s0 .stage{height:42vh}
+ #auto .in{gap:14px}#auto h2{font-size:30px}#auto .btn{min-height:44px;margin-top:12px}
+ .flow{gap:12px}.form h3{display:none}.hub{width:54px;font-size:13px}.flow li{padding:9px 16px 9px 52px}.flow li b{font-size:16px}.flow li small{display:inline;margin-inline-start:8px}.note{margin-top:0}
+ .reel.solo span b+b{display:block}
+ .lab{grid-template-columns:minmax(0,1fr) min(40vw,300px);gap:12px}
+ .ask{padding:16px;border-radius:20px}#prompt{font-size:16px;min-height:11.5em;line-height:1.45}.show{height:auto;width:100%;border-radius:22px}
+ .pick{gap:8px}.pick button{max-width:62px;border-radius:9px}
+ .reels{gap:10px}.reel{height:auto;flex:1}.reel span{padding:6px 10px;inset:auto 6px 6px;font-size:13px}.reel span b+b{display:none}
+ .row button{height:25vh}
+ .res{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.res>div{padding:18px;border-radius:20px}.res .roi{grid-column:span 2}.bars{height:130px}.bars i{font-size:28px;padding-top:7px;border-radius:12px}.res p{font-size:15px;padding-top:10px}.res em{font-size:18px}
+ .words{grid-template-columns:1fr;gap:8px}#talk .in{gap:16px}#talk .lead{font-size:16px}#talk .btn{margin-top:8px;min-height:46px}.ways{margin-top:6px}.words p,.words p:nth-child(n){grid-column:auto;padding:14px 18px;font-size:16px}.words p:nth-child(1){font-size:23px}
+}
+@media(max-width:950px) and (max-height:480px) and (orientation:landscape){
+ .in{padding:66px 24px 78px;gap:18px}h1{font-size:44px}h2,#auto h2{font-size:27px}.lead{font-size:15px}
+ .two,#s0 .in{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr)}#s0 .stage{height:62vh}
+ .show{height:60vh;width:auto}.lab{grid-template-columns:minmax(0,1fr) auto}#prompt{font-size:15px;min-height:7em}
+ .reel{height:58vh;flex:none}.reel.solo{height:62vh}.frames{display:none}.row button{height:30vh}
+ .more .brow .win,.more .tall .win,.more .phone .win{max-height:44vh}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mv{transform:none!important}.bars i{transform:none}.wall{overflow-x:auto}}
+/* keep the cookie bar above the page navigation */
+body #tm-consent{bottom:76px;font-family:Heebo,sans-serif}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBZPWV9L" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<a class="brand" href="https://www.talmarketing.co.il" aria-label="Tal Marketing, לאתר"><img src="img/logo.png" alt=""></a>
+<main id="rail" tabindex="0" aria-label="תיק עבודות, החליקו הצידה">
+<div id="track" style="--n:11">
+<svg id="rib" viewBox="0 0 11000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="p1"/></svg>
+
+<section id="s0" data-n="פתיחה" style="--bg:#F9F7F3"><div class="in">
+ <div class="mv"><h1>תיק <br>עבודות</h1><p class="lead"><b>טל רחבי.</b> אתרים, פרסום ממומן, קריאייטיב ואוטומציות, בשילוב AI.</p>
+ <div class="jump" id="jump"><button data-to="more-sites">אתרים</button><button data-to="ai">וידאו ב-AI</button><button data-to="auto">אוטומציות</button><button data-to="banners">באנרים</button><button data-to="results">תוצאות</button></div>
+ <button class="go" id="start"><i aria-hidden="true">←</i>החליקו כדי להתחיל</button></div>
+ <div class="stage mv b" id="stage" aria-hidden="true"><div class="disc"></div>
+  <div class="fl" style="right:2%;top:16%;width:23%;--r:7deg;--d:14;--w:-2s"><div class="c"><img src="img/sigalit-m.jpg" alt=""></div></div>
+  <div class="fl" style="left:3%;top:4%;width:24%;--r:-8deg;--d:18;--w:-4s"><div class="c"><video src="vid/salinka.mp4" poster="vid/salinka.jpg" muted loop playsinline preload="metadata"></video></div></div>
+  <div class="fl" style="left:0;bottom:3%;width:27%;--r:5deg;--d:26;--w:-1s"><img src="img/b29.jpg" alt=""></div>
+  <div class="fl" style="left:31%;top:6%;width:37%;--r:-2deg;--d:34;--w:-3s"><div class="c"><video src="vid/cam2.mp4" poster="vid/cam2.jpg" muted loop playsinline></video></div></div>
+  <div class="fl" style="right:0;bottom:0;width:29%;--r:-6deg;--d:28;--w:-5s"><img src="img/b25.jpg" alt=""></div>
+ </div></div></section>
+
+<section data-n="סיגלית קדם" style="--bg:#EDE1D3"><div class="in two">
+ <div class="mv"><h2>סיגלית קדם</h2><p class="lead">חנות אונליין לתכשיטים מכסף 925 וזהב 14K, לנשים ולגברים.</p><a class="btn" href="https://sigalitkedem.com">לאתר החי</a></div>
+ <div class="dev mv b"><div class="brow"><div class="bar"><b></b><b></b><b></b><span>sigalitkedem.com</span></div><div class="win pan"><img src="img/sigalit-d.jpg" alt="עמוד הבית של סיגלית קדם במחשב"></div></div>
+ <div class="phone"><div class="win pan" style="--t:22s"><img src="img/sigalit-m.jpg" alt="האתר של סיגלית קדם בנייד"></div></div></div>
+</div></section>
+
+<section data-n="רובין הנדסה" style="--bg:#F7E3A1"><div class="in two">
+ <div class="mv"><h2>רובין הנדסה</h2><p class="lead">אתר לחברת ניהול ופיקוח פרויקטים בבנייה, שפונה לאדריכלים, ליזמים ולבעלי פרויקטים.</p><a class="btn" href="https://rubinhandasa.co.il">לאתר החי</a></div>
+ <div class="dev mv b"><div class="brow"><div class="bar"><b></b><b></b><b></b><span>rubinhandasa.co.il</span></div><div class="win pan"><img src="img/rubin-d.jpg" alt="עמוד הבית של רובין הנדסה במחשב"></div></div>
+ <div class="phone"><div class="win pan" style="--t:22s"><img src="img/rubin-m.jpg" alt="האתר של רובין הנדסה בנייד"></div></div></div>
+</div></section>
+
+<section id="more-sites" data-n="עוד אתרים" style="--bg:#DCE6E8"><div class="in">
+ <h2 class="mv">עוד אתרים שבניתי</h2>
+ <div class="more mv b" id="more"></div>
+</div></section>
+
+<section id="ai" data-n="וידאו ב-AI" style="--bg:#C7D4CB"><div class="in two">
+ <div class="mv"><h2>מבריף כתוב לסרטון מוכן</h2><p class="lead">את הסרטונים האלה יצרתי עם AI. בוחרים סרטון ורואים קטע מההנחיה שממנה הוא נולד.</p></div>
+ <div class="lab mv b"><div class="ask"><h3>ההנחיה, בתרגום לעברית</h3><p id="prompt"></p><div class="pick" id="pick"></div></div>
+ <div class="show" id="show"><video id="aiv" muted loop playsinline></video></div></div>
+</div></section>
+
+<section id="ananda" data-n="סרטון מאויר" style="--bg:#E3DCEF"><div class="in two">
+ <div class="mv"><h2>סרטון מאויר לאננדה</h2><p class="lead">סרטון פרסום למרכז לאבחונים דידקטיים ולהוראה מותאמת. הדמויות, הסצנות והתנועה נוצרו עם AI ונערכו לסיפור אחד. לחיצה על הסרטון מפעילה את הסאונד.</p></div>
+ <div class="film mv b"><button class="reel solo" aria-label="סאונד לסרטון של אננדה"><video src="vid/ananda.mp4" poster="vid/ananda.jpg" muted loop playsinline preload="none"></video><span><b>אננדה</b><b class="snd">סאונד</b></span></button>
+ <div class="frames" aria-hidden="true"><img src="img/an1.jpg" alt=""><img src="img/an2.jpg" alt=""><img src="img/an3.jpg" alt=""><img src="img/an4.jpg" alt=""></div></div>
+</div></section>
+
+<section id="auto" data-n="אוטומציות" style="--bg:#F4DFC8"><div class="in two">
+ <div class="mv"><h2>פנייה נכנסת, והמערכת ממשיכה לבד</h2><p class="lead">זו האוטומציה שבניתי לאתר שלי ב-Zapier. מי שמשאיר פרטים מקבל מייל תודה, ואני מקבלת התראה ושורה מסודרת ברשימת הלידים.</p><button class="btn" id="run">להריץ שוב</button></div>
+ <div class="flow mv b" id="flow">
+  <div class="form"><h3>טופס באתר</h3><p><small>שם</small><b data-t="ישראלה, ליד לדוגמה"></b></p><p><small>במה אפשר לעזור?</small><b data-t="אתר חדש לעסק"></b></p><i>שליחה</i></div>
+  <div class="hub"><span class="lat">Zapier</span></div>
+  <ul><li><b>רשימת לידים</b><small>שורה חדשה ב-Google Sheets</small></li><li><b>וואטסאפ אליי</b><small>התראה על פנייה חדשה</small></li><li><b>מייל תודה</b><small>נשלח למי שהשאיר פרטים</small></li></ul>
+  <p class="note">הדגמה בלבד, שום דבר לא נשלח מהעמוד הזה.</p>
+ </div>
+</div></section>
+
+<section id="banners" data-n="באנרים" style="--bg:#F1EDE5"><div class="in">
+ <header class="mv"><h2>עיצוב באנרים</h2><p class="lead">באנרים חדשים שיצרתי בשילוב AI, לצד עיצובים למוצרים ולשירותים. לחיצה מגדילה.</p></header>
+ <div class="wall" id="wall"></div>
+</div></section>
+
+<section data-n="עריכת וידאו" style="--bg:#F0D9CF"><div class="in two">
+ <div class="mv"><h2>עריכת סרטונים</h2><p class="lead">סרטונים קצרים למותגי אופנה ולנדל״ן. לחיצה על סרטון מפעילה את הסאונד.</p><a class="btn" href="https://drive.google.com/drive/folders/13-tqDWNRmYSEZetOnSOgth20dzU1cl7g?usp=sharing">לכל הסרטונים</a></div>
+ <div class="reels mv b" id="reels"></div>
+</div></section>
+
+<section id="results" data-n="תוצאות" style="--bg:#DDE6DF"><div class="in">
+ <h2 class="mv">תוצאות מקמפיינים</h2>
+ <div class="res mv b">
+  <div><strong>125</strong><em>לידים, 15.43 ₪ לליד</em><p>קמפיין בתחום משחקי הילדים, נתוני חודש.</p></div>
+  <div><strong>24</strong><em>לידים, 65 ₪ לליד</em><p>ועוד 19 שיחות ישירות מהמודעה. טיפולי פיזיותרפיה, וכל לקוח שלישי סוגר סדרת טיפולים.</p></div>
+  <div class="roi"><em style="margin:0">החזר ההשקעה קפץ מ-2 ל-6</em><div class="bars"><i style="--v:33.3%">2</i><i style="--v:100%">6</i></div><p>חנות איקומרס שהגיעה אחרי ירידה משמעותית. לפני תחילת העבודה, ואחריה.</p></div>
+ </div>
+</div></section>
+
+<section id="talk" data-n="דברו איתי" style="--bg:#F9F7F3"><div class="in">
+ <div class="words mv b" style="text-align:right" aria-label="הודעות שקיבלתי מלקוחות">
+  <p>״טל את פשוט אלופה באמת! אין מילים״</p><p>״וואו וואו!! קלעת בול עם העיצוב!״</p>
+  <p>״כל הכבוד טל על העבודה שלך ❤️❤️❤️״</p><p>״רציתי לשתף אותך שאני מאוד מרוצה מהעבודה שלך״</p><p>״באמת המון המון תודה על מה שאת עושה!!״</p>
+ </div>
+ <div class="mv"><h2>בואו נצמח ביחד</h2><p class="lead">כתבו לי בכמה מילים מה אתם צריכים. מתחילים בשיחת היכרות, ובדרך כלל אני חוזרת עוד באותו יום עבודה.</p>
+ <div class="ways"><a class="btn" href="https://wa.me/972549599976">וואטסאפ&nbsp;<span class="lat">054-959-9976</span></a><a class="btn l" href="mailto:talrehavi98@gmail.com"><span class="lat">talrehavi98@gmail.com</span></a><a class="btn l" href="https://www.talmarketing.co.il"><span class="lat">talmarketing.co.il</span></a></div>
+ <p class="legal"><a href="/accessibility">הצהרת נגישות</a><a href="/privacy">פרטיות</a><a href="/privacy#cookies" data-consent-settings>הגדרות עוגיות</a></p></div>
+</div></section>
+</div></main>
+<a class="cta" id="cta" href="https://wa.me/972549599976">דברו איתי בוואטסאפ</a>
+<nav aria-label="ניווט בין המסכים"><button class="ar" id="prev" aria-label="הקודם">→</button><div class="dots" id="dots"></div><button class="ar" id="next" aria-label="הבא">←</button></nav>
+<dialog id="big"><button aria-label="סגירה"><img alt="באנר מוגדל"></button></dialog>
+
+<script src="app.js"></script>
+</body></html>
