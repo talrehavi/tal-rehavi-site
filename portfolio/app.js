@@ -33,6 +33,7 @@ $('#wall').onclick=e=>{const b=e.target.closest('button');if(b){big.querySelecto
 big.onclick=()=>big.close();
 
 $('#reels').innerHTML=[['sayla','SAYLA'],['noble','noble'],['salinka','SALINKA']].map(r=>`<button class="reel" aria-label="סאונד לסרטון ${r[1]}"><video src="vid/${r[0]}.mp4" poster="vid/${r[0]}.jpg" muted loop playsinline preload="metadata"></video><span><b class="lat">${r[1]}</b><b class="snd">סאונד</b></span></button>`).join('');
+$('#shoots').innerHTML=[['skyday','Skymedic Day','lat'],['mpforum','כנס MP GROUP',''],['course','קורס טריקולוגיה','']].map(r=>`<button class="reel" aria-label="סאונד לסרטון ${r[1]}"><video src="vid/${r[0]}.mp4" poster="vid/${r[0]}.jpg" muted loop playsinline preload="none"></video><span><b class="${r[2]}">${r[1]}</b><b class="snd">סאונד</b></span></button>`).join('');
 const mute=()=>$$('.reel').forEach(r=>{r.querySelector('video').muted=true;r.querySelector('.snd').textContent='סאונד'});
 $('#rail').addEventListener('click',e=>{const r=e.target.closest('.reel');if(!r)return;const v=r.querySelector('video'),was=v.muted;mute();if(was){v.muted=false;v.currentTime=0;v.play().catch(()=>{});r.querySelector('.snd').textContent='השתקה'}});
 
@@ -46,7 +47,7 @@ const demo=async()=>{const id=++run,f=$('#flow'),wait=ms=>new Promise(k=>setTime
  for(let s=1;s<6;s++){await wait(s<3?450:650);if(id!=run)return;f.classList.add('s'+s)}};
 
 const rail=$('#rail'),S=$$('#track section'),N=S.length;let now=-1;
-let d='M11000 520',w=11000;for(let i=0;i<22;i++){const y=i%2?860:170;d+=` C${w-170} ${y} ${w-330} ${y} ${w-500} 520`;w-=500}
+let d='M12000 520',w=12000;for(let i=0;i<24;i++){const y=i%2?860:170;d+=` C${w-170} ${y} ${w-330} ${y} ${w-500} 520`;w-=500}
 for(const [id,c,sw] of [['#p1','rgba(255,255,255,.5)',30]]){const p=$(id);p.setAttribute('d',d);p.style.stroke=c;p.style.strokeWidth=sw}
 const go=i=>rail.scrollTo({left:-Math.max(0,Math.min(N-1,i))*rail.clientWidth,behavior:calm?'auto':'smooth'});
 $('#dots').innerHTML=S.map((s,i)=>`<button data-i="${i}">${s.dataset.n}</button>`).join('');
