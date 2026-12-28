@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#F9F7F3">
 <link rel="icon" type="image/png" href="/assets/logo.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Jost:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800&family=Jost:wght@400;500&family=Mea+Culpa&display=swap">
 <style>
 :root{color-scheme:light;--ink:#282C2D;--soft:#4A4E4F;--cream:#F9F7F3;--sage:#96AC9E;--deep:#4F6255;--mist:#C7D4CB;--ease:cubic-bezier(.2,.75,.2,1)}
 *{box-sizing:border-box;min-width:0}
@@ -174,10 +174,12 @@ a{color:inherit}
 .s3 li:nth-child(1)::after,.s4 li:nth-child(2)::after,.s5 li:nth-child(3)::after{transform:none}
 .note{grid-column:1/-1;font-size:14px;color:var(--soft)}
 
-.who{font-weight:700;font-size:clamp(27px,2.7vw,40px);line-height:1.2;color:var(--deep);margin-top:22px}
+.sig{font:400 clamp(88px,8.7vw,150px)/1.1 'Mea Culpa',cursive;letter-spacing:0;white-space:nowrap;width:max-content;max-width:100%;padding:0 .3em 0 .06em;margin-right:-.06em;animation:sign 2.2s .25s var(--ease) both}
+@keyframes sign{from{clip-path:inset(-20% 100% -20% -10%)}to{clip-path:inset(-20% -10% -20% -10%)}}
+.who{font-weight:700;font-size:clamp(32px,3.2vw,48px);line-height:1.2;color:var(--deep);margin-top:4px}
 #s0 .lead{color:var(--ink);font-size:clamp(20px,1.75vw,25px);line-height:1.45;margin-top:8px}
-.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.jump button{min-height:44px;padding:0 18px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px #DCD6CA;font-weight:500;font-size:16px;transition:.3s}
+.jump{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.jump button{min-height:44px;padding:0 13px;border-radius:99px;background:#fff;box-shadow:0 0 0 1px #DCD6CA;font-weight:500;font-size:16px;transition:.3s}
 .jump button:hover{background:var(--ink);color:#fff}
 .cta{position:fixed;z-index:5;top:16px;left:clamp(18px,5vw,72px);display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;background:var(--deep);color:#fff;font-size:15px;font-weight:500;text-decoration:none}
 .cta:hover{background:var(--ink)}.cta[hidden]{display:none}
@@ -220,7 +222,7 @@ dialog::backdrop{background:rgba(238,234,226,.94)}
  .form{padding:14px 18px;border-radius:20px;display:grid;grid-template-columns:1fr 1fr;gap:0 14px}.form h3{grid-column:1/-1;margin:0;font-size:16px}.form p{margin-bottom:10px;padding:5px 0}.form b{font-size:15px}.form i{grid-column:1/-1;min-height:40px}
  .flow ul{gap:8px}.flow li{padding:9px 16px 9px 54px;border-radius:16px}.note{text-align:center;margin-top:-8px}
  .words p:nth-child(3){display:none}.legal{margin-top:10px}
- h1 br{display:none}h1{font-size:min(19vw,92px)}.who{margin-top:12px}#s0 .go{display:none}#s0 .in{gap:14px}#s0 .stage{height:max(33vh,220px)}
+ #s0 .mv{min-width:0}.sig{font-size:min(20.5vw,120px);line-height:1}.who{font-size:28px;margin-top:2px}#s0 .lead{margin-top:4px;font-size:18px}.jump{margin-top:14px}#s0 .go{display:none}#s0 .in{gap:14px}#s0 .stage{height:max(28vh,190px)}
  #next.hint{background:var(--ink);color:#fff;animation:nudge 1.8s ease-in-out infinite}
  #auto .in{gap:14px}#auto h2{font-size:30px}#auto .btn{min-height:44px;margin-top:12px}
  .flow{gap:12px}.form h3{display:none}.hub{width:54px;font-size:13px}.flow li{padding:9px 16px 9px 52px}.flow li b{font-size:16px}.flow li small{display:inline;margin-inline-start:8px}.note{margin-top:0}
@@ -239,7 +241,7 @@ dialog::backdrop{background:rgba(238,234,226,.94)}
  .words p:nth-child(4){display:none}.ways{gap:0 8px}.ways .l{padding:0 14px;font-size:14px}
 }
 @media(max-width:950px) and (max-height:480px) and (orientation:landscape){
- .in{padding:72px 24px 78px;gap:18px}h1{font-size:44px}.who{font-size:22px;margin-top:6px}#s0 .lead{font-size:16px}h2,#auto h2{font-size:27px}.lead{font-size:15px}
+ .in{padding:72px 24px 78px;gap:18px}.sig{font-size:76px}.who{font-size:22px;margin-top:0}#s0 .lead{font-size:16px}h2,#auto h2{font-size:27px}.lead{font-size:15px}
  .two,#s0 .in{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr)}#s0 .stage{height:62vh}
  .show{height:60vh;width:auto}.lab{grid-template-columns:minmax(0,1fr) auto}#prompt{font-size:15px;min-height:7em}
  .reel{height:58vh;flex:none}.reel.solo{height:62vh}.frames{display:none}.row button{height:30vh}
@@ -259,7 +261,7 @@ body #tm-consent{bottom:76px;font-family:Heebo,sans-serif}
 <svg id="rib" viewBox="0 0 11000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="p1"/></svg>
 
 <section id="s0" data-n="פתיחה" style="--bg:#F9F7F3"><div class="in">
- <div class="mv"><h1>תיק <br>עבודות</h1><p class="who">אני טל רחבי</p><p class="lead">בונה אתרים, מנהלת פרסום ממומן ויוצרת קריאייטיב ואוטומציות, בשילוב AI.</p>
+ <div class="mv"><h1 class="sig" lang="en" dir="ltr">Tal Rehavi</h1><p class="who">תיק עבודות</p><p class="lead">אני טל רחבי, בונה אתרים, מנהלת פרסום ממומן ויוצרת קריאייטיב ואוטומציות, בשילוב AI.</p>
  <div class="jump" id="jump"><button data-to="more-sites">אתרים</button><button data-to="ai">וידאו ב-AI</button><button data-to="auto">אוטומציות</button><button data-to="banners">באנרים</button><button data-to="results">תוצאות</button></div>
  <button class="go" id="start"><i aria-hidden="true">←</i>החליקו כדי להתחיל</button></div>
  <div class="stage mv b" id="stage" aria-hidden="true"><div class="disc"></div>
