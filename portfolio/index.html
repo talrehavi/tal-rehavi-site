@@ -106,6 +106,9 @@ a{color:inherit}
 .show.new video{animation:wipe 1.5s var(--ease)}
 @keyframes wipe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
 
+/* shoot days */
+.strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:24px;max-width:430px}
+.strip img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;box-shadow:0 18px 36px -26px rgba(40,44,45,.6)}
 /* reels */
 .reels{display:flex;justify-content:center;gap:clamp(12px,2vw,28px)}
 .reel{position:relative;flex:0 1 auto;height:min(62vh,580px);aspect-ratio:9/16;border-radius:26px;overflow:hidden;box-shadow:0 34px 70px -34px rgba(40,44,45,.65);transition:transform .6s var(--ease)}
@@ -198,7 +201,7 @@ dialog img{border-radius:20px;max-height:84vh;margin:auto}
 dialog::backdrop{background:rgba(238,234,226,.94)}
 
 @media(max-width:1180px){
- .dots button{font-size:0;padding:0;width:min(26px,calc((100vw - 144px)/11));min-height:44px;display:grid;place-items:center}
+ .dots button{font-size:0;padding:0;width:min(26px,calc((100vw - 144px)/12));min-height:44px;display:grid;place-items:center}
  .dots button{position:relative}.dots button::before{content:"";position:absolute;inset:0;margin:auto;width:8px;height:8px;border-radius:9px;background:#B9BDB6;transition:.3s}
  .dots [aria-current=true]{box-shadow:none}.dots [aria-current=true]::before{width:22px;background:var(--deep)}
 }
@@ -235,6 +238,7 @@ dialog::backdrop{background:rgba(238,234,226,.94)}
  .res{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.res>div{padding:18px;border-radius:20px}.res .roi{grid-column:span 2}.bars{height:130px}.bars i{font-size:28px;padding-top:7px;border-radius:12px}.res p{font-size:15px;padding-top:10px}.res em{font-size:18px}
  .words{grid-template-columns:1fr;gap:8px}#talk .in{gap:16px}#talk .lead{font-size:16px}#talk .btn{margin-top:8px;min-height:46px}.ways{margin-top:6px}.words p,.words p:nth-child(n){grid-column:auto;padding:14px 18px;font-size:16px}.words p:nth-child(1){font-size:23px}
 }
+@media(max-width:860px){.strip{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px;max-width:none}.strip img{aspect-ratio:1;border-radius:12px}#shoot .reel span{justify-content:center;white-space:nowrap;font-size:clamp(11px,3.05vw,14px);padding-inline:4px}#shoot .reel span .snd{display:none}}
 @media(max-width:560px) and (max-height:770px){
  #auto .in{gap:10px}#auto h2{font-size:27px}#auto .lead{font-size:15px;line-height:1.45;margin-top:6px}#auto .btn{margin-top:8px}.flow{gap:8px}.hub{margin:-14px auto -6px;z-index:1}.flow ul{gap:6px}.flow li{padding-block:7px}
  .res>div{padding:15px 18px}.res strong{font-size:48px}.res em{font-size:16px}.bars{height:104px}.bars i{font-size:22px;padding-top:5px}
@@ -244,7 +248,7 @@ dialog::backdrop{background:rgba(238,234,226,.94)}
  .in{padding:72px 24px 78px;gap:18px}.sig{font-size:76px}.who{font-size:22px;margin-top:0}#s0 .lead{font-size:16px}h2,#auto h2{font-size:27px}.lead{font-size:15px}
  .two,#s0 .in{grid-template-columns:minmax(0,.85fr) minmax(0,1.3fr)}#s0 .stage{height:62vh}
  .show{height:60vh;width:auto}.lab{grid-template-columns:minmax(0,1fr) auto}#prompt{font-size:15px;min-height:7em}
- .reel{height:58vh;flex:none}.reel.solo{height:62vh}.frames{display:none}.row button{height:30vh}
+ .reel{height:58vh;flex:none}.reel.solo{height:62vh}.frames,.strip{display:none}.row button{height:30vh}
  .more .brow .win,.more .tall .win,.more .phone .win{max-height:44vh}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.mv{transform:none!important}.bars i{transform:none}.wall{overflow-x:auto}}
@@ -257,12 +261,12 @@ body #tm-consent{bottom:76px;font-family:Heebo,sans-serif}
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WBZPWV9L" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="brand" href="https://www.talmarketing.co.il" aria-label="Tal Marketing, לאתר"><img src="img/logo.png" alt=""></a>
 <main id="rail" tabindex="0" aria-label="תיק עבודות, החליקו הצידה">
-<div id="track" style="--n:11">
-<svg id="rib" viewBox="0 0 11000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="p1"/></svg>
+<div id="track" style="--n:12">
+<svg id="rib" viewBox="0 0 12000 1000" preserveAspectRatio="none" aria-hidden="true"><path id="p1"/></svg>
 
 <section id="s0" data-n="פתיחה" style="--bg:#F9F7F3"><div class="in">
  <div class="mv"><h1 class="sig" lang="en" dir="ltr">Tal Rehavi</h1><p class="who">תיק עבודות</p><p class="lead">אני טל רחבי, בונה אתרים, מנהלת פרסום ממומן ויוצרת קריאייטיב ואוטומציות, בשילוב AI.</p>
- <div class="jump" id="jump"><button data-to="more-sites">אתרים</button><button data-to="ai">וידאו ב-AI</button><button data-to="auto">אוטומציות</button><button data-to="banners">באנרים</button><button data-to="results">תוצאות</button></div>
+ <div class="jump" id="jump"><button data-to="more-sites">אתרים</button><button data-to="ai">וידאו ב-AI</button><button data-to="auto">אוטומציות</button><button data-to="banners">באנרים</button><button data-to="shoot">ימי צילום</button><button data-to="results">תוצאות</button></div>
  <button class="go" id="start"><i aria-hidden="true">←</i>החליקו כדי להתחיל</button></div>
  <div class="stage mv b" id="stage" aria-hidden="true"><div class="disc"></div>
   <div class="fl" style="right:2%;top:16%;width:23%;--r:7deg;--d:14;--w:-2s"><div class="c"><img src="img/sigalit-m.jpg" alt=""></div></div>
@@ -319,6 +323,12 @@ body #tm-consent{bottom:76px;font-family:Heebo,sans-serif}
 <section data-n="עריכת וידאו" style="--bg:#F0D9CF"><div class="in two">
  <div class="mv"><h2>עריכת סרטונים</h2><p class="lead">סרטונים קצרים למותגי אופנה ולנדל״ן. לחיצה על סרטון מפעילה את הסאונד.</p><a class="btn" href="https://drive.google.com/drive/folders/13-tqDWNRmYSEZetOnSOgth20dzU1cl7g?usp=sharing">לכל הסרטונים</a></div>
  <div class="reels mv b" id="reels"></div>
+</div></section>
+
+<section id="shoot" data-n="ימי צילום" style="--bg:#CFDDE6"><div class="in two">
+ <div class="mv"><h2>ימי צילום</h2><p class="lead">כנסים וקורסים, מהצילום בשטח ועד סרטון ערוך ומוכן לפרסום. לחיצה על סרטון מפעילה את הסאונד.</p>
+ <div class="strip"><img src="img/ev1.jpg" alt="הרצאה על הבמה ב-Skymedic Day" loading="lazy"><img src="img/ev3.jpg" alt="קבלת הפנים בכנס של MP GROUP" loading="lazy"><img src="img/ev2.jpg" alt="הקהל באולם בכנס של MP GROUP" loading="lazy"><img src="img/ev5.jpg" alt="אולם מלא ב-Skymedic Day" loading="lazy"></div></div>
+ <div class="reels mv b" id="shoots"></div>
 </div></section>
 
 <section id="results" data-n="תוצאות" style="--bg:#DDE6DF"><div class="in">
