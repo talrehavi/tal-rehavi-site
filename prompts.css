@@ -1,0 +1,48 @@
+/* /prompts: free prompts for clinic owners. Same look as the Instagram post that leads here. */
+:root{--bg:#F9F7F3;--ink:#282C2D;--green:#4F6255;--sage:#DCE4DB;--pale:#EEF1EC;--soft:#565C58;--line:#DAD9D2;--hand:#C3DCC9}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:light;font:19px/1.55 Assistant,Arial,sans-serif}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Heebo,Arial,sans-serif;font-weight:600;line-height:1.12;margin:0;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0 0 14px;text-wrap:pretty}ol{list-style:none;margin:0;padding:0}a{color:inherit}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}main:focus{outline:0}
+.skip{position:absolute;right:-999px}.skip:focus{right:12px;top:12px;background:#fff;padding:10px 16px;z-index:9}
+.ic{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:720px;margin:auto;padding:0 20px}
+section{padding:52px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:10px 28px;border:0;border-radius:99px;background:var(--ink);color:#fff;font:600 19px/1.25 Assistant,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn.light{background:#fff;color:var(--ink)}.btn .ic{width:22px;height:22px}.btn.done{background:var(--green)}
+
+.top{position:absolute;z-index:2;top:20px;right:20px}.top img{width:48px;filter:brightness(0) invert(1)}
+.hero{position:relative;padding:0;color:#fff;background:#3A3F3E;overflow:hidden}
+.hero>img{position:absolute;inset:auto 0 0;width:100%;height:80%;object-fit:cover;object-position:50% 40%;filter:saturate(.88);-webkit-mask:linear-gradient(transparent,#000 34%);mask:linear-gradient(transparent,#000 34%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#282c2d66,#282c2d66 34%,#282c2d26 56%,#282c2d70)}
+.hero .wrap{position:relative;z-index:1;min-height:max(620px,min(760px,92svh));padding-top:100px;padding-bottom:28px;display:flex;flex-direction:column;align-items:flex-start}
+h1{font-size:clamp(46px,13vw,72px);line-height:1.04}h1 span{display:block;font-weight:300;font-size:.5em;line-height:1.3;margin-bottom:6px}
+.hand{font:400 33px/1.3 "Gveret Levin",Assistant,sans-serif;color:var(--hand);margin:12px 0 0}
+.hero .btn{margin-top:auto}
+
+.how{padding:34px 0 30px}.how ol{counter-reset:n;display:grid;gap:12px}.how li{counter-increment:n;display:flex;gap:16px;align-items:baseline;line-height:1.4}.how li::before{content:counter(n);font:300 34px/1 Heebo,Arial,sans-serif;color:var(--green);width:22px;flex:none}
+.safe{position:sticky;top:0;z-index:3;background:var(--sage);color:#35443A}.safe p{display:flex;gap:10px;align-items:center;font-size:16px;font-weight:600;line-height:1.3;padding-top:10px;padding-bottom:10px;margin:0 auto}.safe .ic{width:20px;height:20px}
+.safe+section{padding:20px 0 40px}
+h2{font-size:clamp(33px,8.4vw,44px);margin-bottom:14px}.sub{color:var(--soft)}
+.five{background:var(--pale)}
+
+.pr{border-top:1px solid var(--line)}.pr:last-child{border-bottom:1px solid var(--line)}.safe+section .pr{border:0}.five .pr{border-color:#CDD5CB}
+summary{display:flex;align-items:center;gap:14px;min-height:72px;padding:14px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary .ic{color:var(--green)}h3{flex:1;font-size:22px;line-height:1.25;letter-spacing:0}summary::after{content:"";width:11px;height:11px;border:solid var(--soft);border-width:0 1.5px 1.5px 0;transform:rotate(45deg) translate(-3px,-3px);margin-left:4px;transition:transform .2s;flex:none}[open]>summary::after{transform:rotate(-135deg) translate(-2px,-2px)}
+.in{padding:0 0 28px}
+blockquote{margin:0;background:#fff;border-radius:22px;padding:22px 22px 24px;font-size:20px;line-height:1.6;box-shadow:0 14px 34px -22px #282c2d59}
+mark{background:var(--sage);color:var(--green);font-weight:600;border-radius:6px;padding:1px 5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.do{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin-top:14px}.gpt{font-weight:600;padding:14px 0;color:var(--green)}
+.tip{display:flex;gap:12px;margin:18px 0 0;color:var(--soft);font-size:18px;line-height:1.45}.tip .ic{width:22px;height:22px;color:var(--green);margin-top:2px}.tip b{color:var(--ink)}
+.bye{background:var(--ink);color:#fff}.bye p{max-width:30em;font-size:20px;margin-bottom:26px}.bye h2{font-weight:300}
+footer{max-width:720px;margin:auto;padding:30px 20px 48px;font-size:16px;color:var(--soft)}footer nav{display:flex;flex-wrap:wrap;gap:4px 20px;margin-top:10px}footer nav a{padding:8px 0}
+@media(max-width:479px){.do .btn{width:100%}.gpt{width:100%;text-align:center}}
+@media(min-width:800px){
+section{padding:76px 0}.how ol{grid-template-columns:repeat(3,1fr);gap:28px}.how li{flex-direction:column;gap:6px}.how .wrap{max-width:900px}
+.top{right:max(20px,calc(50vw - 500px))}.hero .wrap{max-width:1040px;min-height:620px;padding-top:150px;padding-bottom:56px}
+.hero>img{width:46%;height:100%;inset:0 auto 0 0;object-position:50% 70%;-webkit-mask:none;mask:none}.hero::after{background:linear-gradient(to right,#3a3f3e33,#3a3f3e 46%)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
