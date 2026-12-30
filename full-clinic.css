@@ -82,6 +82,11 @@ a{color:var(--sage)}
 .steps p{color:var(--soft)}
 .bonus{margin-top:10px;background:var(--sand);border-radius:22px;padding:26px 30px}
 
+.peek{background:var(--mist)}
+.pages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:36px}
+.pages figure{margin:0}
+.pages img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 1px 0 rgba(0,0,0,.08),8px 8px 0 rgba(40,44,45,.12)}
+.pages figcaption{margin-top:18px;font-size:18px;font-weight:600}
 .who{background:var(--sand)}
 .names{margin-top:20px;font:400 clamp(24px,2.7vw,32px)/1.5 'Heebo',Arial,sans-serif;max-width:32em}
 .fit{display:grid;grid-template-columns:1fr 1fr;gap:32px 72px;margin-top:48px}
@@ -126,6 +131,8 @@ footer span{align-self:center}
 .steps li{grid-template-columns:48px minmax(0,1fr)}
 .steps li p{grid-column:2}
 .wrap{padding-inline:20px}
+.pages{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding:0 20px 12px;scroll-padding-inline:20px}
+.pages figure{flex:0 0 78%;scroll-snap-align:start}
 .paper,.outs article{padding:26px 22px}
 .acts .btn{width:100%}
 .sentence input,#f-what,#f-city{width:100%}
