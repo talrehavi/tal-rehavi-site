@@ -122,6 +122,7 @@ const head = ({ title, description, url, type = 'website', image }) => `<!doctyp
 <nav aria-label="ניווט ראשי" class="b-nav">
 <a href="/">בית</a>
 <a href="/#services">שירותים</a>
+<a href="/portfolio">תיק עבודות</a>
 <a href="/blog" aria-current="${type === 'website' ? 'page' : 'false'}">בלוג</a>
 <a class="b-cta" href="https://wa.me/972549599976">לשיחת היכרות</a>
 </nav>
@@ -225,7 +226,7 @@ ${posts.length ? `<div class="b-grid">${posts.map(card).join('\n')}</div>` : '<p
 ` + foot;
 writeFileSync(join(OUT, 'index.html'), index);
 
-const urls = ['', '/blog', ...posts.map((p) => `/blog/${p.slug}`), '/accessibility', '/privacy'];
+const urls = ['', '/portfolio', '/blog', ...posts.map((p) => `/blog/${p.slug}`), '/accessibility', '/privacy'];
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls.map((u) => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')}
