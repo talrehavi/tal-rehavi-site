@@ -225,6 +225,7 @@ ${posts.length ? `<div class="b-grid">${posts.map(card).join('\n')}</div>` : '<p
 ` + foot;
 writeFileSync(join(OUT, 'index.html'), index);
 
+// /portfolio is left out on purpose: it is shared by direct link only (noindex)
 const urls = ['', '/blog', ...posts.map((p) => `/blog/${p.slug}`), '/accessibility', '/privacy'];
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
