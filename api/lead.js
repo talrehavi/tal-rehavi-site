@@ -55,7 +55,9 @@ module.exports = async function handler(req, res) {
     utm_campaign: text(body.utm_campaign, MAX.utm),
   };
   const digits = lead.phone.replace(/\D/g, '');
-  if (lead.name.length < 2 || digits.length < 9 || digits.length > 13) {
+  // The free guide asks for a name and an email only; every other form needs a phone.
+  const reachable = body.list === 'free-guide' ? isEmail(lead.email) : digits.length >= 9 && digits.length <= 13;
+  if (lead.name.length < 2 || !reachable) {
     return res.status(422).json({ ok: false, error: 'invalid' });
   }
   if (lead.email && !isEmail(lead.email)) lead.email = '';
