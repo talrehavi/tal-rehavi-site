@@ -1,9 +1,9 @@
 /* /free-guide (free guide form) and /full-diary (buy button).
-   Fill these in when the guide, the Instagram page and the payment page are ready.
+   Fill these in when the guide and the payment page are ready.
    Until then the matching buttons stay hidden or inactive. */
 (function () {
   'use strict';
-  var LINKS = window.GUIDE_LINKS || { guide: '', instagram: '', buy: '' };
+  var LINKS = window.GUIDE_LINKS || { guide: '', instagram: 'https://www.instagram.com/tal.ai.marketing/', buy: '' };
   function wire(sel, url) {
     document.querySelectorAll(sel).forEach(function (a) { if (url) a.href = url; else if (sel !== '[data-buy]') a.hidden = true; });
   }
