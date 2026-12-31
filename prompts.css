@@ -1,4 +1,4 @@
-/* /prompts: free prompts for clinic owners. Same look as the Instagram post that leads here. */
+/* /prompts: free prompts for clinic owners */
 :root{--bg:#F9F7F3;--ink:#282C2D;--green:#4F6255;--sage:#DCE4DB;--pale:#EEF1EC;--soft:#565C58;--line:#DAD9D2;--hand:#C3DCC9}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
@@ -16,12 +16,18 @@ section{padding:52px 0}
 
 .top{position:absolute;z-index:2;top:20px;right:20px}.top img{width:48px;filter:brightness(0) invert(1)}
 .hero{position:relative;padding:0;color:#fff;background:#3A3F3E;overflow:hidden}
-.hero>img{position:absolute;inset:auto 0 0;width:100%;height:80%;object-fit:cover;object-position:50% 40%;filter:saturate(.88);-webkit-mask:linear-gradient(transparent,#000 34%);mask:linear-gradient(transparent,#000 34%)}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#282c2d66,#282c2d66 34%,#282c2d26 56%,#282c2d70)}
-.hero .wrap{position:relative;z-index:1;min-height:max(620px,min(760px,92svh));padding-top:100px;padding-bottom:28px;display:flex;flex-direction:column;align-items:flex-start}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%;filter:saturate(.85)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(#282c2dcc,#282c2d8c 42%,#282c2d38 72%,#282c2d73)}
+.hero .wrap{position:relative;z-index:1;min-height:max(690px,min(800px,94svh));padding-top:92px;padding-bottom:28px;display:flex;flex-direction:column}
 h1{font-size:clamp(46px,13vw,72px);line-height:1.04}h1 span{display:block;font-weight:300;font-size:.5em;line-height:1.3;margin-bottom:6px}
 .hand{font:400 33px/1.3 "Gveret Levin",Assistant,sans-serif;color:var(--hand);margin:12px 0 0}
-.hero .btn{margin-top:auto}
+.chat{margin:auto 0;padding:26px 0 22px;display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.chat p{margin:0;background:#fff;color:var(--ink);padding:9px 18px;border-radius:20px 5px 20px 20px;font-size:18px;line-height:1.4;box-shadow:0 12px 26px -16px #000a;animation:in .6s cubic-bezier(.2,.8,.3,1) both}
+.chat .ans{align-self:flex-end;max-width:290px;background:var(--sage);border-radius:5px 20px 20px 20px;margin-top:5px}
+.chat .hand{align-self:flex-end;background:none;box-shadow:none;color:var(--hand);padding:0;font-size:30px;margin-top:2px}
+.chat p:nth-child(1){animation-delay:.5s}.chat p:nth-child(2){animation-delay:1s}.chat p:nth-child(3){animation-delay:1.5s}.chat p:nth-child(4){animation-delay:2.7s}.chat p:nth-child(5){animation-delay:3.6s}
+@keyframes in{from{opacity:0;transform:translateX(46px)}}
+.hero .btn{align-self:flex-start;justify-self:start}
 
 .how{padding:34px 0 30px}.how ol{counter-reset:n;display:grid;gap:12px}.how li{counter-increment:n;display:flex;gap:16px;align-items:baseline;line-height:1.4}.how li::before{content:counter(n);font:300 34px/1 Heebo,Arial,sans-serif;color:var(--green);width:22px;flex:none}
 .safe{position:sticky;top:0;z-index:3;background:var(--sage);color:#35443A}.safe p{display:flex;gap:10px;align-items:center;font-size:16px;font-weight:600;line-height:1.3;padding-top:10px;padding-bottom:10px;margin:0 auto}.safe .ic{width:20px;height:20px}
@@ -42,7 +48,8 @@ footer{max-width:720px;margin:auto;padding:30px 20px 48px;font-size:16px;color:v
 @media(max-width:479px){.do .btn{width:100%}.gpt{width:100%;text-align:center}}
 @media(min-width:800px){
 section{padding:76px 0}.how ol{grid-template-columns:repeat(3,1fr);gap:28px}.how li{flex-direction:column;gap:6px}.how .wrap{max-width:900px}
-.top{right:max(20px,calc(50vw - 500px))}.hero .wrap{max-width:1040px;min-height:620px;padding-top:150px;padding-bottom:56px}
-.hero>img{width:46%;height:100%;inset:0 auto 0 0;object-position:50% 70%;-webkit-mask:none;mask:none}.hero::after{background:linear-gradient(to right,#3a3f3e33,#3a3f3e 46%)}
+.top{right:max(20px,calc(50vw - 500px))}.hero .wrap{max-width:1040px;min-height:640px;padding:150px 20px 64px;display:grid;grid-template:1fr auto/1.15fr 1fr;column-gap:40px}
+.chat{grid-area:1/2/3/3;align-self:center;padding:0;margin:0;gap:13px}.chat p{font-size:21px;padding:12px 22px}.chat .ans{max-width:350px}.chat .hand{font-size:36px;padding:0}
+.hero>img{object-position:50% 78%}.hero::after{background:linear-gradient(to left,#282c2dd9,#282c2d8c 60%,#282c2d66)}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
